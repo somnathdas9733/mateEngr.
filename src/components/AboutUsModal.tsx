@@ -35,9 +35,8 @@ export const AboutUsModal: React.FC<AboutUsModalProps> = ({ isOpen, onClose }) =
               What the app does
             </h3>
             <p>
-              My app helps students view attendance history, study materials, and holiday
-              information. Teacher tools for attendance and notices are not available in this
-              version yet.
+              Access your attendance records, study materials, and academic schedules all in one
+              place. Teacher tools coming soon.
             </p>
           </div>
 
@@ -74,7 +73,7 @@ export const AboutUsModal: React.FC<AboutUsModalProps> = ({ isOpen, onClose }) =
                 Teacher tools
               </span>
               <p className="text-sm text-slate-400">
-                Teacher controls for attendance and notices are not available yet.
+                Teacher tools for attendance and notices are coming soon.
               </p>
             </div>
           </div>

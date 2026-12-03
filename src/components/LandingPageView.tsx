@@ -81,9 +81,8 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                 College app for students and teachers
               </h1>
               <p className="max-w-xl text-base sm:text-lg text-slate-300 leading-relaxed">
-                My app helps students view attendance history, study materials, and holiday
-                information. Teacher tools for recording attendance and posting notices are not
-                available in this version yet.
+                Access your attendance records, study materials, and academic schedules all in one
+                place. Teacher tools coming soon.
               </p>
             </div>
 
